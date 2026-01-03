@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NETFLIX</title>
+    <link rel="stylesheet" href="netflix.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet" />
+
+</head>
+
+<body>
+
+    <header>
+        <div class="image-container">
+            <img src="netimage.jpg" alt="netflix image" class="image">
+        </div>
+        <div>
+            <h1 class="imagetext"><b>Unlimited movies, TV shows and more</b></h1><br>
+        </div>
+        <div class="subtext">
+            <h3>Starts at ₹149.Cancel at anytime.</h3>
+        </div>
+        <div class="subtxt">
+            <h5>Ready to watch?Enter your email to create or restart your membership.</h5>
+        </div>
+        <nav class="nav">
+            <img class="logo" src="net2.jpg" alt="logo">
+            <select name="dropdown" id="language">
+                <div class="langtext">
+                    <option value="English" id="English" style="color: white; opacity: 100%;">English</option>
+                    <option value="Hindi" id="Hindi">Hindi</option>
+                </div>
+            </select>
+            <div class="signin" id="signin"><button type="signin" id="butcolor">Sign in</button></div>
+
+        </nav>
+    </header>
+    <form>
+        <label for="blank">
+            <div class="email"><input type="email" name="blank" id="email" placeholder="Email Address" required></div>
+            <div class="button" id="button"><button type="button" name="blank" onclick="alert('Email Submitted!')">Get
+                    Started ></button></div>
+        </label>
+    </form>
+    <main>
+        <h2 id="trending">Trending Now</h2>
+        <div class="slider-container">
+            <button class="nav-button nav left" onclick="slideLeft()">&#8249;</button>
+        <div class="slider" id="slider">
+            <img src="pic1.jpg" alt="sqid game">
+                <div class="slide"><img src="pic2.jpg.png" alt="sqid game"></div>
+                <div class="slide"><img src="pic3.jpg.png" alt="sqid game"></div>
+                <div class="slide"><img src="pic4.jpg.png" alt="sqid game"></div>
+                <div class="slide"><img src="pic5.jpg.png" alt="sqid game"></div>
+                <div class="slide"><img src="pic6.jpg.png" alt="sqid game"></div>
+                <div class="slide"><img src="pic7.jpg.png" alt="sqid game"></div>
+                <div class="slide"><img src="pic8.jpg.png" alt="sqid game"></div>
+                <div class="slide"><img src="pic9.jpg.png" alt="sqid game"></div>
+                <div class="slide"><img src="pic10.jpg.png" alt="sqid game"></div>
+            </div>
+            <button class="nav-button nav-right" onclick="slideRight()">&#8250;</button>
+        </div>
+        <script>
+    const slider = document.getElementById('slider');
+
+    function slideLeft() {
+      slider.scrollBy({
+        left: -220,
+        behavior: 'smooth'
+      });
+    }
+
+    function slideRight() {
+      slider.scrollBy({
+        left: 220,
+        behavior: 'smooth'
+      });
+    }
+  </script>
+<h2 id="reason">More Reasons</h2>
+<div class="picreason">
+    <img src="reason1.png" id="reason1" alt="">
+    <img src="reason2.png" id="reason2" alt="">
+    <img src="reason3.png" id="reason3" alt="">
+    <img src="reason4.png" id="reason4" alt="">
+</div>
+</body>
+
+    </main>
+    <footer class="Footer">
+        <p id="call">Question? Call 000-800-919-1743</p>
+        <a href="https://help.netflix.com/en/node/412" id="link1">FAQ</a>
+        <a href="https://help.netflix.com/en" id="link2">Help Center</a>
+        <a href="https://help.netflix.com/en/node/14361" id="link3">Media Center</a>
+        <a href="https://ir.netflix.net/ir-overview/profile/default.aspx" id="link4">Investor Relation</a><br>
+        <a href="https://jobs.netflix.com/" id="link5">Jobs</a>
+        <a href="https://help.netflix.com/en/node/14361" id="link6">Ways to Watch</a>
+        <a href="https://help.netflix.com/legal/termsofuse" id="link7">Terms of Use</a>
+        <a href="https://help.netflix.com/legal/privacy" id="link8">Privacy</a><br>
+        <a href="#" id="link9">Cookie Preferences</a>
+        <a href="https://help.netflix.com/en/node/134094" id="link10">Corporate Information</a>
+        <a href="https://help.netflix.com/en/contactus" id="link11">Contact us</a>
+        <a href="https://fast.com/" id="link12">Speed Test</a><br>
+        <a href="https://help.netflix.com/legal/notices" id="link13">Legal Notices</a>
+        <a href="https://www.netflix.com/in/browse/genre/839338" id="link14">Only on netflix</a>
+
+        <select name="dropdown" id="language2">
+                <div class="langtext">
+                    <option value="English" id="English2" style="color: white; opacity: 100%;">English</option>
+                    <option value="Hindi" id="Hindi2">Hindi</option>
+                </div>
+            </select>
+            <p class="last">Netflix India</p>
+            <p class="lasttxt">This page is protected by Google reCAPTCHA to ensure you're not a bot.</p>
+            <a href="https://policies.google.com/privacy" id="last2">Learn more</a>
+    </footer>
+
+</html>
